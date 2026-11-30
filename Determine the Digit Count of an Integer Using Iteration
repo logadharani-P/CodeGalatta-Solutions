@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        // Write your code here
+        long n = sc.nextLong();
+        long count = 0;
+        n=Math.abs(n);
+        if(n == 0){
+            count = 1;
+        }else{
+        for(;n>0;n=n/10){
+            
+            count++;
+        }
+        }
+        System.out.println(count);
+    }
+}
