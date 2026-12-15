@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        // Write your code here
+        int n;
+        int sum = 0;
+        while(true){
+            n = sc.nextInt();
+            if(n == -1){
+                break;
+            }else{
+                sum += n;
+            }
+        }
+        System.out.println(sum);
+
+    }
+}
