@@ -1,0 +1,16 @@
+int sum = 0;
+
+for(int i = 0; i < n; i++) {
+    int a = arr[i];
+    int b = k;
+
+    while(b != 0) {
+        int temp = a % b;
+        a = b;
+        b = temp;
+    }
+
+    sum += a;
+}
+
+System.out.println(sum);
