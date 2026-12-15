@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        // Write your code here
+        int n1 = sc.nextInt();
+        int n2 = sc.nextInt();
+        for(int i=n1;i<=n2;i++){
+            int isprime = 1;
+            for(int j=2;j<i;j++){
+                if(i%j==0){
+                    isprime = 0;
+                    break;
+                }
+                
+            }
+            if(isprime == 1 && i>1){
+                System.out.print(i+" ");
+            }
+            
+        }
+        System.out.println();
+    }
+}
