@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        // Write your code here
+        int choice;
+        do{
+            choice = sc.nextInt();
+            if(choice != 0){
+                System.out.println("Option "+choice+" selected");
+                
+            }else{
+                System.out.println("Exiting");
+            }
+        }while(choice!=0);
+    }
+}
